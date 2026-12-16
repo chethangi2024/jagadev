@@ -65,8 +65,8 @@ p { margin: 0 0 1em; }
   text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s, transform .2s var(--ease), box-shadow .2s;
 }
 .btn svg { width: 1.15em; height: 1.15em; flex: none; }
-.btn:hover { transform: translateY(-2px); }
-.btn-primary { background: var(--sky); color: #fff; box-shadow: 0 10px 24px -10px rgba(33,155,193,.8); }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--sky); color: #fff; }
 .btn-primary:hover { background: #1b87a9; color: #fff; }
 .btn-navy { background: var(--navy); color: #fff; }
 .btn-navy:hover { background: var(--navy-2); color: #fff; }

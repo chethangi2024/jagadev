@@ -3,8 +3,8 @@ title: Tax Filing
 order: 3
 icon: receipt
 summary: GST Returns for Businesses and Income Tax Returns for Salaried Individuals, Professionals and Businesses, Including Capital Gains.
-image: https://images.unsplash.com/photo-1772588627342-5ec373e236d8?auto=format&fit=crop&w=1400&q=70
-imageAlt: Hands holding Tax Forms beside a calculator and laptop
+image: https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=1400&q=70
+imageAlt: Two People Reviewing Documents at a Table
 whoFor:
   - GST-registered businesses filing monthly or quarterly returns
   - Salaried individuals and pensioners

@@ -159,8 +159,6 @@ content:
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
-          - { name: image, label: Photo, type: image }
-          - { name: imageAlt, label: Photo description, type: string }
       - name: cta
         label: Bottom call-to-action banner
         type: object

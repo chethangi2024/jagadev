@@ -14,8 +14,9 @@ const year = new Date().getFullYear();
     </div>
     <div>
       <h2 class="f-head">Visit</h2>
-      <address>
-        {addressOneLine}
+      <address class="f-addr">
+        <Icon name="pin" size={18} />
+        <span>{addressOneLine}</span>
       </address>
       <p class="f-line"><Icon name="clock" size={18} />{site.hours.days}, {site.hours.time}</p>
       <a class="f-line" href={site.mapsLink} target="_blank" rel="noopener"><Icon name="directions" size={18} />Get Directions</a>
@@ -44,7 +45,10 @@ const year = new Date().getFullYear();
     </div>
   </div>
   <div class="wrap f-bottom">
-    <p>© {year} {site.firmName}. All rights reserved.</p>
+    <div class="f-copy">
+      <p>© {year} {site.firmName}. All rights reserved.</p>
+      <p>Designed and developed by <a href="https://growinvicta.com/" target="_blank" rel="noopener">Grow Invicta</a></p>
+    </div>
     <p class="f-legal">
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/terms">Terms of Use</a>
@@ -61,15 +65,19 @@ const year = new Date().getFullYear();
   .f-desc { max-width: 30ch; }
   .f-head { font-family: var(--sans); font-size: .95rem; font-weight: 650; color: #fff; margin-bottom: 1rem; letter-spacing: .01em; }
   address { font-style: normal; margin-bottom: .9rem; }
+  .f-addr { display: flex; align-items: flex-start; gap: .55rem; color: #d9e6ef; }
+  .f-addr :global(svg) { color: var(--sky); flex: none; margin-top: .2rem; }
   .f-line { display: flex; align-items: center; gap: .55rem; color: #d9e6ef; text-decoration: none; margin: 0 0 .55rem; }
   .f-line :global(svg) { color: var(--sky); flex: none; }
-  a.f-line:hover, .f-list a:hover, .f-legal a:hover { color: #fff; text-decoration: underline; }
+  a.f-line:hover, .f-list a:hover, .f-legal a:hover, .f-copy a:hover { color: #fff; text-decoration: underline; }
   .f-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
-  .f-list a, .f-legal a, .f-social a { color: #d9e6ef; text-decoration: none; }
-  .f-sub { display: block; font-size: .875rem; color: #b9cddb; margin-top: .15rem; }
+  .f-list a, .f-legal a, .f-social a, .f-copy a { color: #d9e6ef; text-decoration: none; }
+  .f-sub { display: block; font-size: .875rem; color: #b9cddb; margin-top: .15rem; margin-bottom: .25rem; }
   .f-social { display: flex; gap: 1rem; }
   .f-bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 3rem; padding-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-size: var(--step--1); position: relative; }
   .f-bottom p { margin: 0; }
+  .f-copy { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; }
   .f-legal { display: flex; flex-wrap: wrap; gap: 1.25rem; }
   @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; } .f-copy { flex-direction: column; gap: .35rem; } }
 </style>

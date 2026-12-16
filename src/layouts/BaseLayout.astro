@@ -126,18 +126,58 @@ const allSchema = [business, crumbSchema, ...schema].filter(Boolean);
         requestAnimationFrame(tick);
       };
 
+      const revealEl = (el: HTMLElement) => {
+        if (el.classList.contains('is-in')) return;
+        el.classList.add('is-in');
+        setTimeout(() => el.classList.add('done'), 1400);
+        el.querySelectorAll<HTMLElement>('[data-count]').forEach(countUp);
+        if (el.hasAttribute('data-count')) countUp(el);
+      };
+
+      const targets = [...document.querySelectorAll<HTMLElement>('[data-reveal], [data-reveal-img], [data-counters]')];
+
       const io = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
           if (!e.isIntersecting) return;
-          const el = e.target as HTMLElement;
-          el.classList.add('is-in');
-          setTimeout(() => el.classList.add('done'), 1400);
-          el.querySelectorAll<HTMLElement>('[data-count]').forEach(countUp);
-          if (el.hasAttribute('data-count')) countUp(el);
-          io.unobserve(el);
+          revealEl(e.target as HTMLElement);
+          io.unobserve(e.target);
         });
       }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-      document.querySelectorAll('[data-reveal], [data-reveal-img], [data-counters]').forEach((el) => io.observe(el));
+      targets.forEach((el) => io.observe(el));
+
+      const revealAboveOrInView = () => {
+        const vh = window.innerHeight;
+        targets.forEach((el) => {
+          if (el.classList.contains('is-in')) return;
+          if (el.getBoundingClientRect().top < vh) {
+            revealEl(el);
+            io.unobserve(el);
+          }
+        });
+      };
+
+      // Immediately show anything already above or inside the viewport on load
+      revealAboveOrInView();
+
+      // Ensure fast scrolls or anchor jumps reveal everything above current scroll position
+      let scrollRevealTick = false;
+      window.addEventListener('scroll', () => {
+        if (scrollRevealTick) return;
+        scrollRevealTick = true;
+        requestAnimationFrame(() => {
+          revealAboveOrInView();
+          scrollRevealTick = false;
+        });
+      }, { passive: true });
+      window.addEventListener('hashchange', () => requestAnimationFrame(revealAboveOrInView));
+
+      // Safety net: reveal all elements after 2.5 seconds
+      setTimeout(() => {
+        targets.forEach((el) => {
+          revealEl(el);
+          io.unobserve(el);
+        });
+      }, 2500);
 
       // Gentle parallax on banner photos
       const layers = [...document.querySelectorAll<HTMLElement>('[data-parallax]')];

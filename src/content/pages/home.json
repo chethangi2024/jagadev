@@ -13,18 +13,18 @@
   },
   "about": {
     "title": "A local Practice that keeps your Compliance in order",
-    "text": "Jagadev Associates LLP works with shop owners, Startups, professionals and salaried individuals across Kothanur, North-East Bengaluru and other states. We handle the paperwork, explain it in plain language, and keep track of what is due next.",
+    "text": "Jagadev Associates LLP works with Shop Owners, Startups, Professionals and Salaried Individuals across India and Globally. We handle the Paperwork and keep track of your Compliances and what is due next.",
     "points": [
-      "One office for Registrations, Returns and Filings",
-      "Documents checked before anything is filed",
-      "In-person visits or fully Remote Service",
-      "Your data handled in line with the DPDP Act"
+      "One Office for Registrations, Returns and Filings",
+      "Documents Checked before anything is Filed",
+      "In-Person Visits or fully Remote Service",
+      "We never share your Data or Documents with others"
     ],
     "image1": "https://images.unsplash.com/photo-1781268034959-8706486c22a4?auto=format&fit=crop&w=1200&q=70",
     "image1Alt": "Professional Reviewing Documents at an Office Desk",
     "image2": "https://images.unsplash.com/photo-1758519289013-9442fb2aeac6?auto=format&fit=crop&w=900&q=70",
     "image2Alt": "Two Colleagues discussing Figures on a Laptop",
-    "badgeValue": "15",
+    "badgeValue": "20",
     "badgeLabel": "years in practice"
   },
   "servicesIntro": {
@@ -32,7 +32,7 @@
     "text": "Five Service areas, one office. Each page lists what is included, the documents to bring and how the work is done."
   },
   "counters": [
-    { "value": 15, "suffix": "", "label": "Years in practice (to confirm)" },
+    { "value": 20, "suffix": "", "label": "Years in Practice" },
     { "value": 5, "suffix": "", "label": "Service areas" },
     { "value": 20, "suffix": "+", "label": "Types of registrations and Filings" },
     { "value": 6, "suffix": "", "label": "Days a week the office is open" }
@@ -60,9 +60,7 @@
   },
   "office": {
     "title": "Visit our office in Kothanur",
-    "text": "Our office is on Maha Yogi Vemanna Reddy Road in Bhoo Vaibhava Layout. Walk in during office hours, or call ahead and we will keep your file ready.",
-    "image": "https://images.unsplash.com/photo-1715593949345-50d3304cff4b?auto=format&fit=crop&w=1400&q=70",
-    "imageAlt": "Bright open office with desks and computers"
+    "text": "Our office is on Maha Yogi Vemanna Reddy Road in Bhoo Vaibhava Layout. Walk in during office hours, or call ahead and we will keep your file ready."
   },
   "cta": {
     "title": "Have a filing coming up? Talk to us today.",

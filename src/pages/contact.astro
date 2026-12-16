@@ -19,27 +19,37 @@ const formKey = site.form.web3formsAccessKey;
 
   <section class="section">
     <div class="wrap contact-grid">
-      <div class="channels" data-stagger="left">
-        <div class="ch">
-          <Icon name="phone" />
-          <div><h2>Call</h2>{site.phones.map((p) => <a href={`tel:${p.tel}`}>{p.label}</a>)}</div>
+      <div class="left-col">
+        <div class="channels" data-stagger="left">
+          <div class="ch">
+            <Icon name="phone" />
+            <div><h2>Call</h2>{site.phones.map((p) => <a href={`tel:${p.tel}`}>{p.label}</a>)}</div>
+          </div>
+          <div class="ch">
+            <Icon name="whatsapp" />
+            <div><h2>WhatsApp</h2><a href={waLink()} target="_blank" rel="noopener">Start a chat</a></div>
+          </div>
+          <div class="ch">
+            <Icon name="mail" />
+            <div><h2>Email</h2><a href={`mailto:${site.email}`}>{site.email}</a></div>
+          </div>
+          <div class="ch">
+            <Icon name="pin" />
+            <div><h2>Office</h2><address>{addressOneLine}</address>
+            {site.address.landmark && <p class="muted">Landmark: {site.address.landmark}</p>}</div>
+          </div>
+          <div class="ch">
+            <Icon name="clock" />
+            <div><h2>Hours</h2><p>{site.hours.days}<br />{site.hours.time}</p></div>
+          </div>
         </div>
-        <div class="ch">
-          <Icon name="whatsapp" />
-          <div><h2>WhatsApp</h2><a href={waLink()} target="_blank" rel="noopener">Start a chat</a></div>
-        </div>
-        <div class="ch">
-          <Icon name="mail" />
-          <div><h2>Email</h2><a href={`mailto:${site.email}`}>{site.email}</a></div>
-        </div>
-        <div class="ch">
-          <Icon name="pin" />
-          <div><h2>Office</h2><address>{addressOneLine}</address>
-          {site.address.landmark && <p class="muted">Landmark: {site.address.landmark}</p>}</div>
-        </div>
-        <div class="ch">
-          <Icon name="clock" />
-          <div><h2>Hours</h2><p>{site.hours.days}<br />{site.hours.time}</p></div>
+        <div class="visit-card" data-reveal="up">
+          <h2>Visit the office</h2>
+          <p class="muted">{site.hours.days}, {site.hours.time}</p>
+          <div class="visit-links">
+            <a href={site.mapsLink} target="_blank" rel="noopener"><Icon name="directions" size={18} />Get Directions</a>
+            <a href={`tel:${site.phones[0].tel}`}><Icon name="phone" size={18} />Call {site.phones[0].label}</a>
+          </div>
         </div>
       </div>
 
@@ -155,6 +165,12 @@ const formKey = site.form.web3formsAccessKey;
   .ch h2 { font-family: var(--head); font-size: .95rem; font-weight: 650; margin-bottom: .25rem; color: var(--navy); }
   .ch a { display: block; font-weight: 600; }
   .ch p, .ch address { margin: 0; color: var(--ink); font-style: normal; }
+  .visit-card { background: #fff; border: 1px solid var(--rule); border-radius: var(--radius-lg); padding: 1.5rem; margin-top: 1.5rem; }
+  .visit-card h2 { font-size: 1.15rem; margin-bottom: .35rem; }
+  .visit-card p { margin: 0 0 1rem; font-size: .95rem; }
+  .visit-links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+  .visit-links a { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; text-decoration: none; }
+  .visit-links a:hover { text-decoration: underline; }
   .enquiry { background: #fff; border: 1px solid var(--rule); border-radius: var(--radius-lg); padding: clamp(1.5rem, 4vw, 2.5rem); box-shadow: var(--shadow); }
   .enquiry h2 { font-size: var(--step-2); }
   .field { display: grid; gap: .35rem; margin-bottom: 1.1rem; }

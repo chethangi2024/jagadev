@@ -81,7 +81,7 @@ const serviceSchema = { '@context': 'https://schema.org', '@type': 'Service', na
         )}
         {d.documents.length > 0 && (
           <div class="card docs" data-reveal="up">
-            <h2 class="card-h"><Icon name="file" size={20} />Documents to bring</h2>
+            <h2 class="card-h"><Icon name="file" size={20} />Documents to Bring</h2>
             <ul class="ticks">{d.documents.map((doc) => <li>{doc}</li>)}</ul>
             <p class="note">We confirm the exact list for your case before you visit.</p>
           </div>
@@ -112,8 +112,8 @@ const serviceSchema = { '@context': 'https://schema.org', '@type': 'Service', na
   .block h2 { font-size: var(--step-2); }
   .includes { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 .75rem; }
   .includes div { padding: 1.1rem 1.25rem; border: 1px solid var(--rule); border-radius: var(--radius); margin-bottom: .75rem; background: #fff; }
-  .includes dt { display: flex; gap: .6rem; align-items: center; font-weight: 650; color: var(--navy); }
-  .includes dt :global(svg) { color: var(--sky); flex: none; }
+  .includes dt { display: flex; gap: .6rem; align-items: flex-start; font-weight: 650; color: var(--navy); }
+  .includes dt :global(svg) { color: var(--sky); flex: none; margin-top: .22rem; }
   .includes dd { margin: .25rem 0 0 1.85rem; color: var(--muted); }
   .steps { list-style: none; counter-reset: st; padding: 0; margin: 0; display: grid; gap: .75rem; }
   .steps li { counter-increment: st; display: grid; grid-template-columns: 2.2rem 1fr; gap: 1rem; align-items: center; }
@@ -131,7 +131,7 @@ const serviceSchema = { '@context': 'https://schema.org', '@type': 'Service', na
   .help { background: var(--navy); border: 0; color: #c9dae6; }
   .help .card-h { color: #fff; font-size: 1.25rem; }
   .card-h { font-family: var(--head); font-size: 1.05rem; font-weight: 650; display: flex; gap: .5rem; align-items: center; margin-bottom: .9rem; }
-  .docs { border-color: var(--sky); box-shadow: inset 4px 0 0 var(--sky); }
+  .docs { border: 1px solid var(--rule); border-top: 3px solid var(--sky); }
   .ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
   .ticks li { position: relative; padding-left: 1.4rem; font-size: .95rem; }
   .ticks li::before { content: ''; position: absolute; left: 0; top: .55em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--sky); }

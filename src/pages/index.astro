@@ -17,7 +17,7 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
       <img data-parallax src={home.hero.image} alt="" fetchpriority="high" onerror="this.remove()" />
     </div>
     <div class="wrap hero-inner on-dark">
-      <p class="hero-loc hero-in" style="--d:0"><Icon name="pin" size={18} />{home.hero.eyebrow}</p>
+      <a class="hero-loc hero-in" style="--d:0" href={site.mapsLink} target="_blank" rel="noopener" aria-label="Open our office location in Google Maps"><Icon name="pin" size={18} />{home.hero.eyebrow}</a>
       <h1 class="hero-in" style="--d:1">{home.hero.headline}</h1>
       <p class="hero-sub hero-in" style="--d:2">{home.hero.subtext}</p>
       <div class="btn-row hero-in" style="--d:3">
@@ -159,9 +159,8 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
           <li><span><Icon name="phone" size={22} /></span><p>{site.phones.map((p) => <a href={`tel:${p.tel}`}>{p.label}</a>)}</p></li>
         </ul>
       </div>
-      <div class="office-visual">
-        <Photo src={home.office.image} alt={home.office.imageAlt} ratio="16 / 10" />
-        <div data-reveal="up"><MapEmbed /></div>
+      <div class="office-visual" data-reveal="up">
+        <MapEmbed />
       </div>
     </div>
   </section>
@@ -176,7 +175,8 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   .hero-media img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); }
   .hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(95deg, rgba(14,42,71,.95) 0%, rgba(14,42,71,.82) 45%, rgba(14,42,71,.35) 100%); }
   .hero-inner { position: relative; z-index: 2; padding-block: 6rem 9rem; }
-  .hero-loc { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .9rem; border-radius: 999px; background: rgba(255,255,255,.12); color: #e3f1f7; font-weight: 600; font-size: .95rem; margin-bottom: 1.5rem; backdrop-filter: blur(4px); }
+  .hero-loc { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .9rem; border-radius: 999px; background: rgba(255,255,255,.12); color: #e3f1f7; font-weight: 600; font-size: .95rem; margin-bottom: 1.5rem; backdrop-filter: blur(4px); text-decoration: none; transition: background-color .2s var(--ease); }
+  .hero-loc:hover { background: rgba(255,255,255,.22); color: #fff; }
   .hero-loc :global(svg) { color: var(--sky); }
   .hero h1 { color: #fff; font-size: clamp(2.4rem, 1.5rem + 3.6vw, 4.4rem); max-width: 17ch; line-height: 1.08; }
   .hero-sub { color: #d2e1ec; font-size: var(--step-1); max-width: 52ch; margin-bottom: 2.25rem; }
@@ -197,7 +197,7 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: center; }
   .collage { position: relative; padding: 0 12% 12% 0; }
   .collage :global(.c-small) { position: absolute; right: 0; bottom: 0; width: 46%; border: 8px solid #fff; box-shadow: var(--shadow); }
-  .badge { position: absolute; left: -1rem; top: 8%; background: var(--sky); color: #fff; border-radius: var(--radius-lg); padding: 1.1rem 1.3rem; box-shadow: 0 16px 34px -14px rgba(33,155,193,.9); display: grid; text-align: center; }
+  .badge { position: absolute; left: 1rem; top: 1rem; background: var(--sky); color: #fff; border-radius: var(--radius-lg); padding: 1.1rem 1.3rem; box-shadow: 0 16px 34px -14px rgba(33,155,193,.9); display: grid; text-align: center; }
   .badge-n { font-family: var(--head); font-size: 2.6rem; font-weight: 800; line-height: 1; }
   .badge-l { font-size: .85rem; font-weight: 600; max-width: 9ch; line-height: 1.25; margin-top: .3rem; }
   .ticks { list-style: none; padding: 0; margin: 1.5rem 0 2rem; display: grid; gap: .8rem; }
@@ -207,11 +207,11 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   /* Services */
   .svc-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
   .svc-card { background: #fff; border-radius: var(--radius-lg); overflow: hidden; text-decoration: none; color: var(--ink); box-shadow: 0 1px 2px rgba(14,42,71,.06); border: 1px solid var(--rule); display: flex; flex-direction: column; transition: transform .35s var(--ease), box-shadow .35s var(--ease), opacity .8s var(--ease) !important; }
-  .svc-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); color: var(--ink); }
+  .svc-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); color: var(--ink); }
   .svc-img { position: relative; }
   .svc-img :global(.photo) { border-radius: 0; }
   .svc-img :global(img) { transition: transform .8s var(--ease); }
-  .svc-card:hover .svc-img :global(img) { transform: scale(1.07); }
+  .svc-card:hover .svc-img :global(img) { transform: scale(1.03); }
   .svc-badge { position: absolute; left: 1.25rem; bottom: -26px; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; background: var(--sky); color: #fff; box-shadow: 0 10px 22px -10px rgba(33,155,193,.9); z-index: 2; transition: background-color .3s; }
   .svc-card:hover .svc-badge { background: var(--navy); }
   .svc-body { padding: 2.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; flex: 1; }
@@ -238,7 +238,7 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   /* Why */
   .why { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
   .why li { padding: 2rem 1.75rem; border-radius: var(--radius-lg); background: var(--paper); border: 1px solid transparent; transition: background-color .3s, border-color .3s, transform .35s var(--ease), box-shadow .35s var(--ease), opacity .8s var(--ease) !important; }
-  .why li:hover { background: #fff; border-color: var(--rule); transform: translateY(-4px); box-shadow: var(--shadow); }
+  .why li:hover { background: #fff; border-color: var(--rule); transform: translateY(-3px); box-shadow: var(--shadow); }
   .why-icon { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 16px; background: #fff; color: var(--sky); box-shadow: 0 8px 20px -12px rgba(14,42,71,.35); margin-bottom: 1.25rem; transition: background-color .3s, color .3s; }
   .why li:hover .why-icon { background: var(--sky); color: #fff; }
   .why p { color: var(--muted); margin: 0; font-size: .975rem; }
@@ -251,16 +251,17 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   .steps p { margin: 0; font-size: .975rem; color: #b9cddb; }
 
   /* Office */
-  .office { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+  .office { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 6vw, 5rem); align-items: stretch; }
   .office-list { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1.25rem; }
   .office-list li { display: flex; gap: 1rem; }
   .office-list li > span { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--sky-tint); color: var(--sky-ink); }
   .office-list address, .office-list p { font-style: normal; margin: 0; font-weight: 500; }
   .office-list p { display: grid; }
   .office-list a { font-weight: 600; }
-  .office-visual { display: grid; gap: 1.25rem; }
-  .office-visual :global(.map) { min-height: 260px; }
-  .office-visual :global(.map iframe) { min-height: 260px; }
+  .office-visual { display: flex; flex-direction: column; min-height: 420px; }
+  .office-visual :global(.map-wrap) { flex: 1; height: 100%; }
+  .office-visual :global(.map) { flex: 1; min-height: 420px; }
+  .office-visual :global(.map iframe) { min-height: 420px; }
 
   @media (max-width: 1000px) {
     .svc-cards { grid-template-columns: repeat(2, 1fr); }
@@ -268,6 +269,9 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
     .steps { grid-template-columns: repeat(2, 1fr); row-gap: 3rem; }
     .steps::before { display: none; }
     .about, .office { grid-template-columns: 1fr; }
+    .office-visual { min-height: 320px; }
+    .office-visual :global(.map) { min-height: 320px; }
+    .office-visual :global(.map iframe) { min-height: 320px; }
     .collage { max-width: 560px; }
   }
   @media (max-width: 760px) {
@@ -279,6 +283,6 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   }
   @media (max-width: 600px) {
     .svc-cards, .why, .steps { grid-template-columns: 1fr; }
-    .badge { left: .5rem; }
+    .badge { left: 1rem; top: 1rem; }
   }
 </style>
