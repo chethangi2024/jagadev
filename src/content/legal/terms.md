@@ -1,7 +1,7 @@
 ---
 title: Terms of Use
-version: "2026-11-v1"
-lastUpdated: "16 November 2026"
+version: "2026-11-v2"
+lastUpdated: "16 December 2026"
 seoDescription: Terms governing the use of the Jagadev Associates LLP website.
 ---
 
@@ -45,8 +45,8 @@ We may update these terms from time to time. The version number and date at the 
 
 ## 10. Governing law
 
-These terms are governed by the laws of India. Courts in Bengaluru, Karnataka have exclusive jurisdiction.
+These Terms are Governed by the Laws of India. Courts in Bengaluru, Karnataka have exclusive jurisdiction.
 
 ## 11. Contact
 
-Email jagadevassociatesllp@gmail.com or call +91 99458 40776.
+Email accounts@jagadevassociatesllp.com or call +91 99458 40776.

@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
-version: "2026-11-v2"
-lastUpdated: "16 November 2026"
+version: "2026-11-v3"
+lastUpdated: "16 December 2026"
 seoDescription: How Jagadev Associates LLP collects, uses and protects personal data under the Digital Personal Data Protection Act, 2023.
 ---
 
@@ -9,7 +9,7 @@ seoDescription: How Jagadev Associates LLP collects, uses and protects personal 
 
 ## 1. Who we are
 
-Jagadev Associates LLP (LLPIN AAX-9095) is a tax, audit and corporate affairs practice at No. 170, Ground Floor, Eesha Nilaya, 9th Cross, Bhoo Vaibhava Layout, Maha Yogi Vemanna Reddy Road, Kyalasanahalli, Kothanur Post, Bengaluru 560077. For personal data collected through this website, we are the *Data Fiduciary*.
+Jagadev Associates LLP (LLPIN AAX-9095) is a Tax, Audit and Corporate Affairs practice at No. 170, Ground Floor, Eesha Nilaya, 9th Cross, Bhoo Vaibhava Layout, Maha Yogi Vemanna Reddy Road, Kyalasanahalli, Kothanur Post, Bengaluru 560077. For personal data collected through this website, we are the *Data Fiduciary*.
 
 ## 2. What we collect
 
@@ -73,7 +73,7 @@ To use any of these rights, contact the Grievance Officer below.
 ## 9. Grievance Officer
 
 **[Name to be confirmed]**, Grievance Officer
-Email: jagadevassociatesllp@gmail.com
+Email: jagadish.devaraj@jagadevassociatesllp.com
 Phone: +91 99458 40776
 
 We will respond within 30 days. If you are not satisfied with our response, you may complain to the Data Protection Board of India.

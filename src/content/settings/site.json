@@ -1,7 +1,7 @@
 {
   "firmName": "Jagadev Associates LLP",
   "shortName": "Jagadev Associates",
-  "descriptor": "Tax practitioners, auditors and corporate affairs",
+  "descriptor": "Tax Practitioners, Auditors and Corporate Affairs",
   "llpin": "AAX-9095",
   "partnerName": "J Devaraj",
   "partnerRole": "Designated Partner",
@@ -18,7 +18,7 @@
   ],
   "whatsapp": "919945840776",
   "whatsappMessage": "Hello Jagadev Associates, I would like to enquire about",
-  "email": "jagadevassociatesllp@gmail.com",
+  "email": "accounts@jagadevassociatesllp.com",
   "address": {
     "line1": "No. 170, Ground Floor, Eesha Nilaya",
     "line2": "9th Cross, Bhoo Vaibhava Layout, Maha Yogi Vemanna Reddy Road",
@@ -49,7 +49,7 @@
   "grievanceOfficer": {
     "name": "[Name to be confirmed]",
     "role": "Grievance Officer",
-    "email": "jagadevassociatesllp@gmail.com",
+    "email": "jagadish.devaraj@jagadevassociatesllp.com",
     "phone": "+91 99458 40776",
     "responseTime": "within 30 days"
   },
@@ -59,7 +59,7 @@
   },
   "seo": {
     "defaultTitle": "Jagadev Associates LLP | Tax, GST & Company Compliance in Kothanur, Bengaluru",
-    "defaultDescription": "GST, income tax, company and LLP registration, ROC filings, accounting and payroll compliance for businesses in Kothanur and north-east Bengaluru. Open Mon–Sat.",
+    "defaultDescription": "GST, Income Tax, Labour Law, Company and LLP Registration, ROC Filings and Accounting for Businesses in Kothanur, Bengaluru and other states. Open Mon–Sat.",
     "shareImage": "/images/share-card.png"
   }
 }

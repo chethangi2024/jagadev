@@ -2,27 +2,27 @@
 title: Audit & Statutory Compliance
 order: 5
 icon: shield
-summary: Preparation of financial statements, audit support and ongoing statutory compliance so your business meets the laws that apply to it.
+summary: Preparation of Financial Statements, Audit Support and ongoing Statutory Compliance so your business meets the Laws that apply to it.
 image: https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=1400&q=70
 imageAlt: Two people reviewing documents at a table
 whoFor:
-  - Businesses that need financial statements prepared each year
-  - Companies and firms preparing for an audit
-  - Owners who want one place to track all statutory compliance
+  - Businesses that need Financial Statements prepared each year
+  - Companies and Firms preparing for an Audit
+  - Owners who want one place to track all Statutory Compliance
 includes:
-  - name: Financial statements
-    detail: Preparation of financial statements in line with applicable accounting standards.
-  - name: Audit support
-    detail: Getting books, schedules and records ready for the auditor. [Client to confirm the exact audit services offered.]
-  - name: Statutory compliance review
-    detail: A check of the registrations, returns and filings your business is required to keep up.
-  - name: Due-date tracking
-    detail: A personal list of your due dates across GST, income tax, labour and company law.
+  - name: Financial Statements
+    detail: Preparation of Financial Statements in line with applicable Accounting Standards.
+  - name: Audit Support
+    detail: Getting Books, schedules and records ready for the Auditor. [Client to confirm the exact Audit Services offered.]
+  - name: Statutory Compliance review
+    detail: A check of the Registrations, Returns and Filings your business is required to keep up.
+  - name: Due-date Tracking
+    detail: A personal list of your due dates across GST, Income Tax, Labour and Company Law.
 documents:
-  - Books of account and trial balance for the year
-  - Bank statements and reconciliations
-  - Fixed asset and loan details
-  - Previous year's financial statements
+  - Books of Account and Trial Balance for the year
+  - Bank Statements and Reconciliations
+  - Fixed Asset and Loan details
+  - Previous year's Financial Statements
 steps:
   - We review where your records stand today.
   - We agree the scope and timeline.
@@ -32,8 +32,8 @@ turnaround: ""
 faqs:
   - q: What does statutory compliance cover?
     a: It covers the registrations, returns and filings your business must keep up under GST, income tax, labour and company law. The exact list depends on your business.
-seoTitle: Financial Statements, Audit Support & Compliance in Bengaluru | Jagadev Associates
-seoDescription: Preparation of financial statements, audit support and statutory compliance reviews for businesses in Kothanur and north-east Bengaluru.
+seoTitle: Financial Statements, Audit Support & Compliance in Bengaluru | Jagadev Associates LLP
+seoDescription: Preparation of financial statements, audit support and statutory compliance reviews for businesses in Kothanur, Bengaluru and other states.
 ---
 
 Compliance is easier when someone keeps the whole picture in view. We prepare your annual financial statements and keep track of every statutory requirement that applies to your business.

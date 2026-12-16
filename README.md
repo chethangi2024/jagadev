@@ -41,7 +41,7 @@ To add a service, copy one file in `src/content/services/`, rename it (the file 
 - [ ] Replace `public/images/logo-aj.jpg` with a sharp vector logo (SVG) and update `Header.astro` / `Footer.astro`.
 - [ ] Fill in the partner bio, years in practice, landmark and Grievance Officer name in the content files.
 - [ ] Confirm the numbers in the counter strip in `home.json` (years in practice etc.).
-- [ ] Get a free access key from https://web3forms.com (using jagadevassociatesllp@gmail.com) and paste it into `form.web3formsAccessKey` in `site.json`. Until then the form asks visitors to call or WhatsApp.
+- [ ] Get a free access key from https://web3forms.com (using accounts@jagadevassociatesllp.com) and paste it into `form.web3formsAccessKey` in `site.json`. Until then the form asks visitors to call or WhatsApp.
 - [ ] Have a lawyer review the Privacy Policy and Terms of Use, then remove the "Draft for review" notes.
 - [ ] Add cookieless analytics (e.g. Cloudflare Web Analytics or Plausible) in `src/layouts/BaseLayout.astro`, just before `</head>`.
 - [ ] Point jagadevassociatesllp.com to the new host, submit `/sitemap-index.xml` in Google Search Console, and update the Google Business Profile.

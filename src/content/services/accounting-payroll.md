@@ -2,38 +2,38 @@
 title: Accounting & Payroll
 order: 4
 icon: calculator
-summary: Bookkeeping, payroll processing, PF and ESI registration and returns, and compliance for businesses that use contractors.
+summary: Book Keeping, Payroll Processing, PF and ESI Registration and Returns, and Compliance for Businesses that use Contractors.
 image: https://images.unsplash.com/photo-1707779491435-000c45820db2?auto=format&fit=crop&w=1400&q=70
-imageAlt: Calculator on a desk next to a laptop
+imageAlt: Calculator on a desk next to a Laptop
 whoFor:
   - Small businesses without an in-house accountant
   - Employers who need payroll, PF and ESI handled every month
   - Businesses that engage contractors and need to stay compliant
 includes:
-  - name: Bookkeeping
-    detail: Monthly or annual books of account, kept ready for tax filing and audit.
+  - name: Book keeping
+    detail: Monthly or Annual Books of Account, kept ready for Tax Filing and Audit.
   - name: Payroll
-    detail: Salary computation, payslips and statutory deductions.
+    detail: Salary Computation, payslips and statutory deductions.
   - name: PF & ESI
     detail: Registration, monthly contributions and returns.
   - name: Professional Tax
     detail: Monthly deduction and payment for employers in Karnataka.
-  - name: Contractor compliance
+  - name: Contractor Compliance
     detail: Records and filings for businesses that engage contract labour.
 documents:
-  - Bank statements for the period
-  - Sales and purchase invoices, and expense bills
-  - Employee details, attendance and salary structure (for payroll)
+  - Bank Statements for the period
+  - Sales and Purchase Invoices, and Expense Bills
+  - Employee details, attendance and Salary Structure (for payroll)
   - Existing PF and ESI registration details, if any
 steps:
-  - We understand how your business records transactions today.
-  - We agree a monthly routine for sharing documents.
-  - We keep the books and run payroll on schedule.
+  - We understand how your Business records transactions today.
+  - We agree a Monthly routine for sharing documents.
+  - We keep the Books and run payroll on schedule.
   - You receive reports and filing confirmations every month.
 turnaround: ""
 faqs:
   - q: When does my business need PF and ESI registration?
-    a: It depends on the number of employees and the type of establishment. Tell us your headcount and we will confirm what applies.
+    a: It depends on the number of Employees and the type of Establishment. Tell us your headcount and we will confirm what applies.
   - q: Can you work with the accounting software I already use?
     a: Usually, yes. Tell us what you use and we will confirm.
 seoTitle: Accounting, Payroll, PF & ESI Services in Bengaluru | Jagadev Associates

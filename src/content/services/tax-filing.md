@@ -2,21 +2,21 @@
 title: Tax Filing
 order: 3
 icon: receipt
-summary: GST returns for businesses and income tax returns for salaried individuals, professionals and businesses, including capital gains.
+summary: GST Returns for Businesses and Income Tax Returns for Salaried Individuals, Professionals and Businesses, Including Capital Gains.
 image: https://images.unsplash.com/photo-1772588627342-5ec373e236d8?auto=format&fit=crop&w=1400&q=70
-imageAlt: Hands holding tax forms beside a calculator and laptop
+imageAlt: Hands holding Tax Forms beside a calculator and laptop
 whoFor:
   - GST-registered businesses filing monthly or quarterly returns
   - Salaried individuals and pensioners
   - Professionals and small business owners
   - Anyone who has sold shares, mutual funds or property
 includes:
-  - name: GST returns
+  - name: GST Returns
     detail: GSTR-1, GSTR-3B and annual returns, with input tax credit reconciliation.
-  - name: Income tax returns
-    detail: Returns for salaried individuals, professionals, businesses and firms.
+  - name: Income Tax Returns
+    detail: Returns for Salaried individuals, Professionals, businesses and firms.
   - name: Capital gains
-    detail: Computation for shares, mutual funds and property sales.
+    detail: Computation for shares, Mutual Funds and Property sales.
   - name: TDS
     detail: TDS returns and certificates for businesses that deduct tax.
   - name: Notices

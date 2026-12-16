@@ -9,7 +9,7 @@ const year = new Date().getFullYear();
   <div class="wrap footer-grid">
     <div class="f-brand">
       <img src="/images/logo-aj.jpg" alt={`${site.firmName} logo`} width="56" height="56" />
-      <p class="f-name">{site.firmName}</p>
+      <p class="f-name">JAGADEV ASSOCIATES LLP</p>
       <p class="f-desc">{site.descriptor}. LLPIN {site.llpin}.</p>
     </div>
     <div>
@@ -18,7 +18,7 @@ const year = new Date().getFullYear();
         {addressOneLine}
       </address>
       <p class="f-line"><Icon name="clock" size={18} />{site.hours.days}, {site.hours.time}</p>
-      <a class="f-line" href={site.mapsLink} target="_blank" rel="noopener"><Icon name="directions" size={18} />Get directions</a>
+      <a class="f-line" href={site.mapsLink} target="_blank" rel="noopener"><Icon name="directions" size={18} />Get Directions</a>
     </div>
     <div>
       <h2 class="f-head">Contact</h2>
@@ -32,7 +32,14 @@ const year = new Date().getFullYear();
     <div>
       <h2 class="f-head">Services</h2>
       <ul class="f-list">
-        {services.map((s) => <li><a href={`/services/${s.id}`}>{s.data.title}</a></li>)}
+        {services.map((s) => (
+          <li>
+            <a href={`/services/${s.id}`}>{s.data.title}</a>
+            {s.id === 'business-registrations' && (
+              <a class="f-sub" href="/services/business-registrations">GST, PT, labour and MSME Act</a>
+            )}
+          </li>
+        ))}
       </ul>
     </div>
   </div>
@@ -59,6 +66,7 @@ const year = new Date().getFullYear();
   a.f-line:hover, .f-list a:hover, .f-legal a:hover { color: #fff; text-decoration: underline; }
   .f-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
   .f-list a, .f-legal a, .f-social a { color: #d9e6ef; text-decoration: none; }
+  .f-sub { display: block; font-size: .875rem; color: #b9cddb; margin-top: .15rem; }
   .f-social { display: flex; gap: 1rem; }
   .f-bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 3rem; padding-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-size: var(--step--1); position: relative; }
   .f-bottom p { margin: 0; }
