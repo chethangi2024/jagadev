@@ -156,7 +156,7 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
         <ul class="office-list" data-stagger="up">
           <li><span><Icon name="pin" size={22} /></span><address>{addressOneLine}</address></li>
           <li><span><Icon name="clock" size={22} /></span><p>{site.hours.days}<br />{site.hours.time}</p></li>
-          <li><span><Icon name="phone" size={22} /></span><p>{site.phones.map((p) => <a href={`tel:${p.tel}`}>{p.label}</a>)}</p></li>
+          <li><span><Icon name="phone" size={22} /></span><p><a href={`tel:${site.phones[0].tel}`}>{site.phones[0].label}</a></p></li>
         </ul>
       </div>
       <div class="office-visual" data-reveal="up">
@@ -221,7 +221,8 @@ const services = (await getCollection('services')).sort((a, b) => a.data.order -
   .svc-more :global(svg) { transition: transform .3s var(--ease); }
   .svc-card:hover .svc-more :global(svg) { transform: translateX(5px); }
   .svc-help { background: linear-gradient(150deg, var(--navy), #164b75); color: #c9dae6; padding: 2.25rem 1.75rem; justify-content: center; border: 0; }
-  .svc-help h3 { color: #fff; font-size: 1.45rem; }
+  .svc-help:hover { color: #c9dae6; }
+  .svc-help h3, .svc-help:hover h3 { color: #fff; font-size: 1.45rem; }
   .svc-help p { margin-bottom: 1.5rem; }
   .svc-help .btn { align-self: flex-start; }
   .help-icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: rgba(255,255,255,.1); color: var(--sky); margin-bottom: 1.25rem; }

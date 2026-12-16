@@ -3,8 +3,8 @@
     "eyebrow": "Kothanur, Bengaluru 560077",
     "headline": "Tax, GST, PT, Labour Law and Company Compliance for your Business",
     "subtext": "Registrations, Returns, Accounts and ROC Filings for Businesses and Individuals in Kothanur, North-East Bengaluru and other states. Visit our office or consult us by phone and WhatsApp.",
-    "image": "https://images.unsplash.com/photo-1758518730083-4c12527b6742?auto=format&fit=crop&w=2000&q=70",
-    "imageAlt": "Professionals in a Meeting in a Modern Office",
+    "image": "https://images.unsplash.com/photo-1765366417046-f46361a7f26f?auto=format&fit=crop&w=2000&q=70",
+    "imageAlt": "Office Seating Area with Large Windows in Bengaluru",
     "highlights": [
       { "icon": "clock", "title": "Open 6 days", "text": "Mon–Sat, 9:30 AM – 8:30 PM" },
       { "icon": "video", "title": "Remote consults", "text": "Phone, WhatsApp and Email" },
@@ -20,15 +20,15 @@
       "In-Person Visits or fully Remote Service",
       "We never share your Data or Documents with others"
     ],
-    "image1": "https://images.unsplash.com/photo-1781268034959-8706486c22a4?auto=format&fit=crop&w=1200&q=70",
-    "image1Alt": "Professional Reviewing Documents at an Office Desk",
-    "image2": "https://images.unsplash.com/photo-1758519289013-9442fb2aeac6?auto=format&fit=crop&w=900&q=70",
-    "image2Alt": "Two Colleagues discussing Figures on a Laptop",
+    "image1": "https://images.unsplash.com/photo-1612758455687-fa6030dad6d6?auto=format&fit=crop&w=1600&q=70",
+    "image1Alt": "Office Meeting Room",
+    "image2": "https://images.unsplash.com/photo-1565514158882-617325fbd873?auto=format&fit=crop&w=1600&q=70",
+    "image2Alt": "Indian Rupee Banknotes",
     "badgeValue": "20",
     "badgeLabel": "years in practice"
   },
   "servicesIntro": {
-    "title": "Our services",
+    "title": "Our Services",
     "text": "Five Service areas, one office. Each page lists what is included, the documents to bring and how the work is done."
   },
   "counters": [

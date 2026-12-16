@@ -8,15 +8,11 @@
   "yearsInPractice": "20",
   "phones": [
     {
-      "label": "+91 99458 40776",
-      "tel": "+919945840776"
-    },
-    {
       "label": "+91 99804 47134",
       "tel": "+919980447134"
     }
   ],
-  "whatsapp": "919945840776",
+  "whatsapp": "919980447134",
   "whatsappMessage": "Hello Jagadev Associates, I would like to enquire about",
   "email": "accounts@jagadevassociatesllp.com",
   "address": {
@@ -47,14 +43,14 @@
   ],
   "social": [],
   "grievanceOfficer": {
-    "name": "[Name to be confirmed]",
+    "name": "J Devaraj",
     "role": "Grievance Officer",
     "email": "jagadish.devaraj@jagadevassociatesllp.com",
     "phone": "+91 99458 40776",
     "responseTime": "within 30 days"
   },
   "form": {
-    "web3formsAccessKey": "",
+    "web3formsAccessKey": "aa21c4a1-6fbc-46ee-b06f-dbc1c7342422",
     "noticeVersion": "2026-11-v2"
   },
   "seo": {

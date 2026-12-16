@@ -3,8 +3,8 @@ title: Audit & Statutory Compliance
 order: 5
 icon: shield
 summary: Preparation of Financial Statements, Audit Support and ongoing Statutory Compliance so your business meets the Laws that apply to it.
-image: https://images.unsplash.com/photo-1781268034959-8706486c22a4?auto=format&fit=crop&w=1400&q=70
-imageAlt: Professional Reviewing Documents at an Office Desk
+image: https://images.unsplash.com/photo-1765366417030-16d9765d920a?auto=format&fit=crop&w=1600&q=70
+imageAlt: Office with White Desks and Black Chairs in Bengaluru
 whoFor:
   - Businesses that need Financial Statements prepared each year
   - Companies and Firms preparing for an Audit

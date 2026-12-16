@@ -3,8 +3,8 @@ title: Company & LLP
 order: 2
 icon: landmark
 summary: Private Limited Company and LLP Incorporation, plus the yearly and event-based ROC Filings that keep them compliant.
-image: https://images.unsplash.com/photo-1549923746-c502d488b3ea?auto=format&fit=crop&w=1400&q=70
-imageAlt: Two business people shaking hands in an office
+image: https://images.unsplash.com/photo-1612758455687-fa6030dad6d6?auto=format&fit=crop&w=1600&q=70
+imageAlt: Office Meeting Room
 whoFor:
   - Founders choosing between a company and an LLP
   - Partnerships converting to an LLP

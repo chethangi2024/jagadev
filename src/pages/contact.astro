@@ -15,7 +15,7 @@ const formKey = site.form.web3formsAccessKey;
   description="Call, WhatsApp, email or visit Jagadev Associates LLP in Bhoo Vaibhava Layout, Kothanur, Bengaluru. Open Monday to Saturday, 9:30 AM to 8:30 PM."
   breadcrumbs={crumbs}
 >
-  <PageHero title="Contact us" intro="Call or WhatsApp for the quickest reply. You can also send an enquiry below or visit the office." crumbs={crumbs} image="https://images.unsplash.com/photo-1549923746-c502d488b3ea?auto=format&fit=crop&w=2000&q=70" imageAlt="Two Business People shaking hands in an office" />
+  <PageHero title="Contact us" intro="Call or WhatsApp for the quickest reply. You can also send an enquiry below or visit the office." crumbs={crumbs} image="https://images.unsplash.com/photo-1765366417044-9e84ce8ec942?auto=format&fit=crop&w=2000&q=70" imageAlt="Armchairs by a Window with City View" />
 
   <section class="section">
     <div class="wrap contact-grid">
@@ -23,7 +23,7 @@ const formKey = site.form.web3formsAccessKey;
         <div class="channels" data-stagger="left">
           <div class="ch">
             <Icon name="phone" />
-            <div><h2>Call</h2>{site.phones.map((p) => <a href={`tel:${p.tel}`}>{p.label}</a>)}</div>
+            <div><h2>Call</h2><a href={`tel:${site.phones[0].tel}`}>{site.phones[0].label}</a></div>
           </div>
           <div class="ch">
             <Icon name="whatsapp" />
@@ -55,7 +55,8 @@ const formKey = site.form.web3formsAccessKey;
 
       <form class="enquiry" data-reveal="right" data-form data-key={formKey} novalidate>
         <h2>Send an enquiry</h2>
-        <input type="hidden" name="subject" value="New website enquiry" />
+        <input type="hidden" name="subject" value="New website enquiry – Jagadev Associates LLP" />
+        <input type="hidden" name="from_name" value="Jagadev Associates Website" />
         <input type="hidden" name="notice_version" value={site.form.noticeVersion} />
         <input type="hidden" name="consent_recorded_at" value="" />
         <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" />
@@ -140,13 +141,17 @@ const formKey = site.form.web3formsAccessKey;
       say('Online enquiries are not connected yet. Please call or WhatsApp us using the details on this page.', 'err');
       return;
     }
+    const payload: Record<string, FormDataEntryValue> = { access_key: key, ...data };
+    if (typeof data.email === 'string' && data.email.trim()) {
+      payload.replyto = data.email.trim();
+    }
     const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
     btn.disabled = true; say('Sending your enquiry…');
     try {
       const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ access_key: key, ...data }),
+        body: JSON.stringify(payload),
       });
       const json = await res.json();
       if (!json.success) throw new Error(json.message);

@@ -28,22 +28,22 @@
   ],
   "gallery": [
     {
-      "src": "https://images.unsplash.com/photo-1747992021633-762a63985d01?auto=format&fit=crop&w=1200&q=70",
-      "alt": "Modern office workspace (placeholder for office photo)"
+      "src": "https://images.unsplash.com/photo-1765366417030-16d9765d920a?auto=format&fit=crop&w=1600&q=70",
+      "alt": "Office with White Desks and Black Chairs"
     },
     {
-      "src": "https://images.unsplash.com/photo-1715593949345-50d3304cff4b?auto=format&fit=crop&w=1200&q=70",
-      "alt": "Open office with desks (placeholder for office photo)"
+      "src": "https://images.unsplash.com/photo-1765366417033-5d74f04ca77a?auto=format&fit=crop&w=1600&q=70",
+      "alt": "Office with Blue Seating and Desks"
     },
     {
-      "src": "https://images.unsplash.com/photo-1758762641372-e3b52bf061d4?auto=format&fit=crop&w=1200&q=70",
-      "alt": "Team working at computers (placeholder for office photo)"
+      "src": "https://images.unsplash.com/photo-1765366417044-9e84ce8ec942?auto=format&fit=crop&w=1600&q=70",
+      "alt": "Armchairs by a Window with City View"
     },
     {
-      "src": "https://images.unsplash.com/photo-1758519289013-9442fb2aeac6?auto=format&fit=crop&w=1200&q=70",
-      "alt": "Colleagues discussing figures (placeholder for office photo)"
+      "src": "https://images.unsplash.com/photo-1765366417046-f46361a7f26f?auto=format&fit=crop&w=1600&q=70",
+      "alt": "Office Seating Area with Large Windows"
     }
   ],
-  "heroImage": "https://images.unsplash.com/photo-1758762641372-e3b52bf061d4?auto=format&fit=crop&w=2000&q=70",
-  "heroImageAlt": "Team working at Computers in a Modern Office"
+  "heroImage": "https://images.unsplash.com/photo-1765366417060-78ab27464ad4?auto=format&fit=crop&w=2000&q=70",
+  "heroImageAlt": "Office Table by a Large Window in Bengaluru"
 }

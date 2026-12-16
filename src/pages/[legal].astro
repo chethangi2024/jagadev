@@ -20,4 +20,44 @@ const crumbs = [{ name: doc.data.title, href: `/${doc.id}` }];
     <div class="wrap"><article class="prose"><Content /></article></div>
   </section>
 </BaseLayout>
-<style>.meta { color: var(--muted); font-size: var(--step--1); margin: 0; }</style>
+<style>
+  .meta { color: var(--muted); font-size: var(--step--1); margin: 0; }
+  .prose :global(#grievance-officer) { scroll-margin-top: 100px; border-radius: 8px; }
+  .prose :global(.grievance-highlight) {
+    background-color: rgba(33, 155, 193, 0.16);
+    border-radius: 8px;
+    padding: .25rem .6rem;
+    margin-inline: -.6rem;
+    animation: grievance-fade 2.2s ease-out forwards;
+  }
+  @keyframes grievance-fade {
+    0%, 25% { background-color: rgba(33, 155, 193, 0.18); }
+    100% { background-color: transparent; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .prose :global(.grievance-highlight) {
+      animation: none;
+      background-color: rgba(33, 155, 193, 0.12);
+    }
+  }
+</style>
+<script>
+  const highlightGrievance = () => {
+    if (window.location.hash !== '#grievance-officer') return;
+    const heading = document.getElementById('grievance-officer');
+    if (!heading) return;
+    const nodes = [heading];
+    let next = heading.nextElementSibling;
+    while (next && next.tagName !== 'H2') {
+      nodes.push(next);
+      next = next.nextElementSibling;
+    }
+    nodes.forEach((el) => {
+      el.classList.remove('grievance-highlight');
+      void (el as HTMLElement).offsetWidth;
+      el.classList.add('grievance-highlight');
+    });
+  };
+  highlightGrievance();
+  window.addEventListener('hashchange', highlightGrievance);
+</script>

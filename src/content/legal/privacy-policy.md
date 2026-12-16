@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-version: "2026-11-v3"
+version: "2026-11-v6"
 lastUpdated: "16 December 2026"
 seoDescription: How Jagadev Associates LLP collects, uses and protects personal data under the Digital Personal Data Protection Act, 2023.
 ---
@@ -40,7 +40,7 @@ Only the service providers that help us run this website and respond to you:
 | Service | Purpose |
 | --- | --- |
 | Website hosting provider | Serves the website |
-| Form delivery service | Sends form submissions to our email |
+| Web3Forms (form delivery service) | Sends form submissions to our email |
 | Google (Gmail) | Our email inbox |
 | Cookieless analytics provider | Anonymous visit statistics |
 | Google Maps | Shows our office location on the Home and Contact pages. Google may set its own cookies when the map loads; see Google's privacy policy. |
@@ -70,9 +70,9 @@ Under the DPDP Act, you can:
 
 To use any of these rights, contact the Grievance Officer below.
 
-## 9. Grievance Officer
+<h2 id="grievance-officer">9. Grievance Officer</h2>
 
-**[Name to be confirmed]**, Grievance Officer
+**J Devaraj**, Grievance Officer
 Email: jagadish.devaraj@jagadevassociatesllp.com
 Phone: +91 99458 40776
 

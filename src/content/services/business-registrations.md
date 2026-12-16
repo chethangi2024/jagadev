@@ -3,8 +3,8 @@ title: Business Registrations
 order: 1
 icon: store
 summary: GST, MSME–UDYAM, Shops & Establishment (Labour Law), Professional Tax, Import Export Code (IEC), ESI and PF Registrations and any other Startup Company Registrations required for New & Growing Business.
-image: https://images.unsplash.com/photo-1758762641372-e3b52bf061d4?auto=format&fit=crop&w=1400&q=70
-imageAlt: Team working at Computers in a Modern Office
+image: https://images.unsplash.com/photo-1709967884183-7ffa9d168508?auto=format&fit=crop&w=1600&q=70
+imageAlt: Vidhana Soudha, Bengaluru
 whoFor:
   - Shops, traders and service businesses starting out
   - Proprietors and partnerships crossing the GST turnover limit

@@ -28,7 +28,7 @@ const business = {
   url: Astro.site?.href,
   logo: new URL('/images/logo-aj.jpg', Astro.site).href,
   image: ogImage,
-  telephone: site.phones.map((p) => p.tel),
+  telephone: site.phones[0].tel,
   email: site.email,
   address: {
     '@type': 'PostalAddress',

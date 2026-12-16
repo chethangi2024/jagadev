@@ -3,8 +3,8 @@ title: Accounting & Payroll
 order: 4
 icon: calculator
 summary: Book Keeping, Payroll Processing, PF and ESI Registration and Returns, and Compliance for Businesses that use Contractors.
-image: https://images.unsplash.com/photo-1707779491435-000c45820db2?auto=format&fit=crop&w=1400&q=70
-imageAlt: Calculator on a desk next to a Laptop
+image: https://images.unsplash.com/photo-1765366417033-5d74f04ca77a?auto=format&fit=crop&w=1600&q=70
+imageAlt: Office with Blue Seating and Desks in Bengaluru
 whoFor:
   - Small businesses without an in-house accountant
   - Employers who need payroll, PF and ESI handled every month

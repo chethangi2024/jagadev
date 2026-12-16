@@ -7,9 +7,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
   <div class="wrap topbar-inner">
     <span class="tb-item"><Icon name="clock" size={16} />{site.hours.short}</span>
     <span class="tb-group">
-      {site.phones.map((p) => (
-        <a class="tb-item" href={`tel:${p.tel}`}><Icon name="phone" size={16} />{p.label}</a>
-      ))}
+      <a class="tb-item" href={`tel:${site.phones[0].tel}`}><Icon name="phone" size={16} />{site.phones[0].label}</a>
       <a class="tb-item" href={waLink()} target="_blank" rel="noopener"><Icon name="whatsapp" size={16} />WhatsApp</a>
     </span>
   </div>

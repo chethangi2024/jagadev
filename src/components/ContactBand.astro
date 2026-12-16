@@ -14,7 +14,6 @@ const { title = home.cta.title, text = home.cta.text, topic } = Astro.props;
     </div>
     <div class="btn-row" data-reveal="right">
       <a class="btn btn-primary" href={`tel:${site.phones[0].tel}`}><Icon name="phone" />Call {site.phones[0].label}</a>
-      <a class="btn btn-primary" href={`tel:${site.phones[1].tel}`}><Icon name="phone" />Call {site.phones[1].label}</a>
       <a class="btn btn-ghost" href={waLink(topic)} target="_blank" rel="noopener"><Icon name="whatsapp" />WhatsApp us</a>
     </div>
   </div>

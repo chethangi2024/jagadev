@@ -56,7 +56,7 @@ To add a service, copy one file in `src/content/services/`, rename it (the file 
 
 ## Photo credits
 
-Placeholder photos are from Unsplash and are free to use under the [Unsplash License](https://unsplash.com/license): cornerstone accounting Services, Musemind UX Agency, Spl Interiors, tommao wang, Kelly Sikkema, Saish Patil, Mahadev Ittina, Sebastian Herrmann, Vitaly Gariev, Mehdi Mirzaie and Olena Kholina. Replace them with the firm's own photos before launch where possible.
+Placeholder photos are from Unsplash and are free to use under the [Unsplash License](https://unsplash.com/license): The Yardcoworking, Lalit Kumar, rupixen, Jayanth Muppaneni, and Mahadev Ittina. Replace them with the firm's own photos before launch where possible.
 
 ## Animations
 

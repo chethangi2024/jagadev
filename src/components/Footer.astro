@@ -23,7 +23,7 @@ const year = new Date().getFullYear();
     </div>
     <div>
       <h2 class="f-head">Contact</h2>
-      {site.phones.map((p) => <a class="f-line" href={`tel:${p.tel}`}><Icon name="phone" size={18} />{p.label}</a>)}
+      {site.phones[0] && <a class="f-line" href={`tel:${site.phones[0].tel}`}><Icon name="phone" size={18} />{site.phones[0].label}</a>}
       <a class="f-line" href={waLink()} target="_blank" rel="noopener"><Icon name="whatsapp" size={18} />WhatsApp us</a>
       <a class="f-line" href={`mailto:${site.email}`}><Icon name="mail" size={18} />{site.email}</a>
       {site.social.length > 0 && (
@@ -52,7 +52,7 @@ const year = new Date().getFullYear();
     <p class="f-legal">
       <a href="/privacy-policy">Privacy Policy</a>
       <a href="/terms">Terms of Use</a>
-      <span>Grievance Officer: <a href={`mailto:${site.grievanceOfficer.email}`}>{site.grievanceOfficer.email}</a></span>
+      <a class="f-grievance" href="/privacy-policy#grievance-officer">Grievance Officer</a>
     </p>
   </div>
 </footer>
@@ -77,7 +77,9 @@ const year = new Date().getFullYear();
   .f-bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 3rem; padding-top: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-size: var(--step--1); position: relative; }
   .f-bottom p { margin: 0; }
   .f-copy { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; }
-  .f-legal { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+  .f-legal { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
+  .f-legal .f-grievance { display: inline-flex; align-items: center; padding: .35rem .8rem; border: 1px solid rgba(255,255,255,.38); border-radius: 999px; color: #fff; font-size: .85rem; font-weight: 550; line-height: 1.2; transition: background-color .2s, border-color .2s; }
+  .f-legal .f-grievance:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.75); text-decoration: none; }
   @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; } .f-copy { flex-direction: column; gap: .35rem; } }
 </style>
