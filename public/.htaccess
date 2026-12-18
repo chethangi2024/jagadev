@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# Redirect HTTP to HTTPS and www to apex domain
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.jagadevassociatesllp\.com$ [NC]
+RewriteRule ^(.*)$ https://jagadevassociatesllp.com/$1 [R=301,L]
+
+# Redirect old .html pages (guard index.html against DirectoryIndex loop)
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^services\.html$ /services [R=301,L]
+RewriteRule ^facilities\.html$ /about [R=301,L]
+RewriteRule ^contact\.html$ /contact [R=301,L]
+
+# Custom 404 page
+ErrorDocument 404 /404.html

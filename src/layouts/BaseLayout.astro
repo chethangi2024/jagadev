@@ -92,6 +92,7 @@ const allSchema = [business, crumbSchema, ...schema].filter(Boolean);
     <meta name="twitter:image" content={ogImage} />
     <link rel="preconnect" href="https://images.unsplash.com" />
     {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    <meta name="google-site-verification" content="tKoe4wmZTiEh5gq6tPonSWaB6SZIRgYBk3Pzf7-gmV8" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
