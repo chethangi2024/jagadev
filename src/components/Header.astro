@@ -17,7 +17,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
     <a class="brand" href="/" aria-label={`${site.firmName}, home`}>
       <img src="/images/logo-aj.jpg" alt="" width="48" height="48" />
       <span class="brand-text">
-        <span class="brand-name">{site.firmName}</span>
+        <span class="brand-name">{site.firmName}<sup class="tm" aria-label="registered trademark">®</sup></span>
         <span class="brand-sub">Tax, Audit &amp; Corporate Affairs</span>
       </span>
     </a>

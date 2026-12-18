@@ -101,6 +101,7 @@ const formKey = site.form.web3formsAccessKey;
           </label>
         </div>
 
+        <div class="h-captcha" data-captcha="true"></div>
         <p class="status" role="status" aria-live="polite" data-status></p>
         <button class="btn btn-primary" type="submit"><Icon name="send" />Send enquiry</button>
       </form>
@@ -113,6 +114,7 @@ const formKey = site.form.web3formsAccessKey;
       <MapEmbed />
     </div>
   </section>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </BaseLayout>
 
 <script>
@@ -136,6 +138,12 @@ const formKey = site.form.web3formsAccessKey;
     const data = Object.fromEntries(new FormData(form).entries());
     if (data.botcheck) return;
 
+    const captcha = String(data['h-captcha-response'] ?? '').trim();
+    if (!captcha) {
+      say("Please complete the captcha so we know you're not a robot.", 'err');
+      return;
+    }
+
     const key = form.dataset.key;
     if (!key) {
       say('Online enquiries are not connected yet. Please call or WhatsApp us using the details on this page.', 'err');
@@ -156,8 +164,10 @@ const formKey = site.form.web3formsAccessKey;
       const json = await res.json();
       if (!json.success) throw new Error(json.message);
       form.reset();
+      (window as unknown as { hcaptcha?: { reset: () => void } }).hcaptcha?.reset();
       say('Enquiry sent. We will call you back during office hours.', 'ok');
     } catch {
+      (window as unknown as { hcaptcha?: { reset: () => void } }).hcaptcha?.reset();
       say('Your enquiry could not be sent. Please call or WhatsApp us instead.', 'err');
     } finally { btn.disabled = false; }
   });
@@ -189,9 +199,11 @@ const formKey = site.form.web3formsAccessKey;
   .notice p { font-size: .85rem; color: var(--ink); margin-bottom: .75rem; }
   .check { display: grid; grid-template-columns: 22px 1fr; gap: .6rem; align-items: start; font-weight: 500; font-size: .92rem; color: var(--ink); margin-top: .55rem; cursor: pointer; }
   .check input { width: 20px; height: 20px; margin-top: .1rem; accent-color: var(--navy); }
+  .h-captcha { margin: .5rem 0 1rem; }
   .status { min-height: 1.5em; font-weight: 600; font-size: .95rem; }
   .status[data-kind='ok'] { color: #1d7a46; }
   .status[data-kind='err'] { color: #b42318; }
   @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
   @media (max-width: 520px) { .field-row { grid-template-columns: 1fr; } }
+  @media (max-width: 359px) { .h-captcha { transform: scale(.82); transform-origin: 0 0; margin-bottom: 0; } }
 </style>

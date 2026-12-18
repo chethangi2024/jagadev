@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
-version: "2026-11-v6"
-lastUpdated: "16 December 2026"
+version: "2026-11-v7"
+lastUpdated: "18 December 2026"
 seoDescription: How Jagadev Associates LLP collects, uses and protects personal data under the Digital Personal Data Protection Act, 2023.
 ---
 
@@ -13,7 +13,7 @@ Jagadev Associates LLP (LLPIN AAX-9095) is a Tax, Audit and Corporate Affairs pr
 
 ## 2. What we collect
 
-**Through the enquiry form:** your name, phone number, email address (optional), the service you are interested in and your message.
+**Through the enquiry form:** your name, phone number, email address (optional), the service you are interested in and your message. When you use the contact form, a captcha checks that you are a person; it may collect technical data about your device.
 
 **When you call or WhatsApp us:** your phone number, name and whatever you choose to share in the conversation.
 
@@ -44,6 +44,7 @@ Only the service providers that help us run this website and respond to you:
 | Google (Gmail) | Our email inbox |
 | Cookieless analytics provider | Anonymous visit statistics |
 | Google Maps | Shows our office location on the Home and Contact pages. Google may set its own cookies when the map loads; see Google's privacy policy. |
+| hCaptcha (via Web3Forms) | Checks that enquiries come from a person, not a robot. It may collect technical data such as your IP address and browser details, and may set its own cookies. |
 
 These providers process data on our instructions. We may also disclose data where the law requires it.
 

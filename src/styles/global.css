@@ -52,6 +52,7 @@ p { margin: 0 0 1em; }
 .skip { position: absolute; left: -999px; top: 0; background: var(--navy); color: #fff; padding: .6rem 1rem; z-index: 100; }
 .skip:focus { left: 1rem; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tm { font-size: .55em; line-height: 0; vertical-align: super; color: inherit; }
 
 /* Small coloured kicker above section titles (sentence case) */
 .kicker { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--head); font-weight: 700; font-size: .95rem; color: var(--sky-ink); margin-bottom: .6rem; }
